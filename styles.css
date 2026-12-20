@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.addresses-wrapper {
+  padding: 20px;
+}
+
+.address__icon {
+  width: 70px;
+}
+
+.address__status {
+  width: 32px;
+}
+
+.address {
+  position: relative;
+  display: inline-block;
+  vertical-align: top;
+  width: 32%;
+  margin: 1%;
+  padding: 40px 20px;
+  background-color: #ffe4c4;
+  border-radius: 10px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+  font-style: normal;
+}
+.address__delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #ff8e50;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 36px;
+  line-height: 20px;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 0 10px 0 10px;
+}
+.address__delete-btn:hover {
+  background-color: #ffd050;
+}
+
+.address__status {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+}
+.address__header {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.address__icon {
+  float: left;
+  margin-right: 10px;
+}
+.address:first-child {
+  margin-left: 0;
+  background-color: #f0ffc1;
+}
+
+.address:last-child {
+  margin-right: 0;
+  background-color: #b6ffda;
+}
+
+.address:hover {
+  background-color: #f3f3f3;
+}
+
+@media (max-width: 767px) {
+  .address {
+    width: 100%;
+    margin: 0 0 20px 0;
+  }
+}
